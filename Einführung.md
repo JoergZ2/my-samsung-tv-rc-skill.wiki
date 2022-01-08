@@ -1,9 +1,8 @@
 
 Dieser Skill integriert die Bibliothek samsungctl. Mehr Informationen dazu unter https://github.com/Ape/samsungctl.
 
-## Einführung
 Benutzeraussagen sind _kursiv_ dargestellt.
-Ausgiebig getestet ist der Skill in Deutsch. Ich hoffe er funktioniert auch in Englisch. Eine ausführliche Referenz zu den Intents gibt es auf dieser Seite 
+Ausgiebig getestet ist der Skill in Deutsch. Ich hoffe er funktioniert auch in Englisch. Eine ausführliche Referenz zu den Intents gibt es auf dieser Seite: [Refenz](./Referenz) 
 
 Unkompliziert sind Anweisungen, die nur eine einfache (single) Aktion nach sich ziehen. Beispiel: _Fernseher lauter_. Das übermittelt nur das einfache Kommando um die Lautsärke um eine Stufe zu erhöhen.
 
