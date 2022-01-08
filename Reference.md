@@ -72,10 +72,10 @@ directonal information
 
 **pos_nr.entity**
 
-`#
-##
-###
-####`
+`#`
+`##`
+`###`
+`####`
 
 
 **poweroff.intent**
