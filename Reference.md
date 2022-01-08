@@ -139,6 +139,8 @@ make the (tv | television) quieter
 
 **vol_up.intent**
 
+(tv | television) louder
+
 turn up the (tv | television)
 
 make the (tv | television) louder
