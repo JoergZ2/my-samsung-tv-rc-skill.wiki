@@ -1,4 +1,4 @@
-German version
+[German version](./Referenz)
 
 **channel_by_dialog.intent**
 
