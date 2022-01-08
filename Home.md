@@ -3,7 +3,7 @@ Welcome to the my-samsung-tv-rc-skill wiki!
 ## Introduction
 This skill integrates the samsungctl library. More information is available at [https://github.com/Ape/samsungctl](https://github.com/Ape/samsungctl).
 
-The skill is extensively tested in German. I hope it works also in English ;-). A detailed reference to the intents can be found on this page: [Reference](../Reference) 
+The skill is extensively tested in German. I hope it works also in English ;-). A detailed reference to the intents can be found on this page: [Reference](./Reference) 
 
 ## Some hints...
 Statements (utterances) are shown in italics.
